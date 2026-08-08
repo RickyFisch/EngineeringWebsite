@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Engineering portfolio of Eric Fischer, a Mechanical Engineering student at Boston University."
+    >
+
+    <title>Eric Fischer | Engineering Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Keeps the full wide rugby photo visible instead of cropping it. */
+        .rugby-image {
+            background: #eef3f8;
+            object-fit: contain !important;
+            object-position: center;
+        }
+
+        /* Reliable YouTube preview that works even when local embeds fail. */
+        .video-direct-link {
+            display: block;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+        }
+
+        .video-direct-link img {
+            display: block;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+            width: 100%;
+        }
+
+        .video-direct-link::after {
+            background: rgba(13, 35, 64, 0.32);
+            content: "";
+            inset: 0;
+            position: absolute;
+            transition: background 0.25s ease;
+        }
+
+        .video-play-button {
+            align-items: center;
+            background: #f47b20;
+            border-radius: 999px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+            color: #ffffff;
+            display: inline-flex;
+            font-size: 1rem;
+            font-weight: 800;
+            gap: 10px;
+            left: 50%;
+            padding: 14px 22px;
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            white-space: nowrap;
+            z-index: 1;
+        }
+
+        .video-direct-link:hover img {
+            transform: scale(1.03);
+        }
+
+        .video-direct-link:hover::after {
+            background: rgba(13, 35, 64, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-mark">EF</span>
+                <span class="logo-name">Eric Fischer</span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#coursework">Coursework</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#personal">Beyond Engineering</a>
+                <a href="#contact" class="nav-contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section id="home" class="hero">
+            <div class="hero-decoration hero-decoration-one"></div>
+            <div class="hero-decoration hero-decoration-two"></div>
+
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="eyebrow">
+                        Mechanical Engineering Portfolio
+                    </p>
+
+                    <h1>
+                        Engineering ideas into
+                        <span>real solutions.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        I am a Mechanical Engineering student at Boston
+                        University combining design, programming, data analysis,
+                        and hands-on experimentation to create practical
+                        engineering projects.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a
+                            href="#projects"
+                            class="button primary-button"
+                        >
+                            Explore My Projects
+                        </a>
+
+                        <a
+                            href="Assets/documents/ericresumeVnew.pdf"
+                            class="button secondary-button"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View Résumé
+                        </a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div>
+                            <strong>Mechanical Design</strong>
+
+                            <span>
+                                CAD, analysis, and prototyping
+                            </span>
+                        </div>
+
+                        <div>
+                            <strong>Software and Data</strong>
+
+                            <span>
+                                Python, MATLAB, SQL, and web development
+                            </span>
+                        </div>
+
+                        <div>
+                            <strong>Field Experience</strong>
+
+                            <span>
+                                Construction engineering and QA/QC
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="hero-card-top">
+                        <span class="status-dot"></span>
+                        <span>Currently building</span>
+                    </div>
+
+                    <h2>
+                        Engineering through experimentation
+                    </h2>
+
+                    <p>
+                        My portfolio includes electromechanical systems,
+                        engineering software, structural analysis, construction
+                        technology, and experimental prototypes.
+                    </p>
+
+                    <div class="hero-card-stat">
+                        <span>Focus</span>
+                        <strong>Design + Data + Testing</strong>
+                    </div>
+
+                    <div class="hero-card-stat">
+                        <span>University</span>
+                        <strong>Boston University</strong>
+                    </div>
+
+                    <div class="hero-card-stat">
+                        <span>Major</span>
+                        <strong>Mechanical Engineering</strong>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- =========================
+             ABOUT
+        ========================== -->
+
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="section-label">About Me</p>
+
+                <h2>
+                    Engineering beyond the classroom
+                </h2>
+
+                <p class="section-description">
+                    I combine mechanical engineering fundamentals with
+                    programming, CAD, data analysis, and hands-on fabrication.
+                    I am especially interested in aerospace systems, product
+                    development, robotics, and software engineering.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-card">
+                    <span class="card-number">01</span>
+
+                    <h3>Design</h3>
+
+                    <p>
+                        Creating mechanical concepts, CAD models, assemblies,
+                        technical drawings, and physical prototypes.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <span class="card-number">02</span>
+
+                    <h3>Analysis</h3>
+
+                    <p>
+                        Using engineering fundamentals, MATLAB, Python, and data
+                        to evaluate systems and support technical decisions.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <span class="card-number">03</span>
+
+                    <h3>Experimentation</h3>
+
+                    <p>
+                        Building, testing, measuring, troubleshooting, and
+                        improving devices through repeated iteration.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             PROJECTS
+        ========================== -->
+
+        <section id="projects" class="section projects-section">
+            <div class="section-heading">
+                <p class="section-label">Featured Work</p>
+
+                <h2>Engineering projects</h2>
+
+                <p class="section-description">
+                    A selection of mechanical, software, structural, and
+                    experimental projects that demonstrate how I approach
+                    technical problems.
+                </p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card featured-project">
+                    <div class="project-top">
+                        <span class="project-number">01</span>
+                        <span class="project-type">Electromechanical</span>
+                    </div>
+
+                    <h3>Electromagnetic Piston Motor</h3>
+
+                    <p>
+                        A CAD-based motor concept using controlled
+                        electromagnetic coils to drive a reciprocating plunger
+                        connected to a rotating flywheel.
+                    </p>
+
+                    <div class="tags">
+                        <span>SolidWorks</span>
+                        <span>Electromagnetism</span>
+                        <span>Mechanical Design</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        View project
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">02</span>
+                        <span class="project-type">Software</span>
+                    </div>
+
+                    <h3>Stock Analysis Platform</h3>
+
+                    <p>
+                        A Python and Streamlit research platform for evaluating
+                        company fundamentals, technical indicators, investment
+                        hypotheses, and historical trading edges.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>SQL</span>
+                        <span>API Integration</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        View project
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">03</span>
+                        <span class="project-type">Structural</span>
+                    </div>
+
+                    <h3>MATLAB Truss Solver</h3>
+
+                    <p>
+                        A structural-analysis program that calculates support
+                        reactions and internal member forces for statically
+                        determinate truss systems.
+                    </p>
+
+                    <div class="tags">
+                        <span>MATLAB</span>
+                        <span>Statics</span>
+                        <span>Linear Algebra</span>
+                    </div>
+
+                    <a
+                        href="Assets/documents/Truss_Analysis_Under_Stress_MATLAB_Code_Class-Mechanics.m"
+                        class="project-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View project
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">04</span>
+                        <span class="project-type">Prototype</span>
+                    </div>
+
+                    <h3>Concrete Slump Testing Device</h3>
+
+                    <p>
+                        An experimental device designed to estimate concrete
+                        consistency using rotational resistance, motor torque,
+                        and electrical current measurements.
+                    </p>
+
+                    <div class="tags">
+                        <span>Arduino</span>
+                        <span>Circuit Design</span>
+                        <span>Prototyping</span>
+                        <span>Construction</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        View project
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             VIDEO
+        ========================== -->
+
+        <section
+            id="video-portfolio"
+            class="section video-section"
+        >
+            <div class="section-heading">
+                <p class="section-label">
+                    Engineering Portfolio Video
+                </p>
+
+                <h2>
+                    See my projects in action
+                </h2>
+
+                <p class="section-description">
+                    A visual overview of my engineering projects, technical
+                    experience, design process, CAD work, and hands-on
+                    prototypes.
+                </p>
+            </div>
+
+            <div class="video-container">
+                <a
+                    href="https://www.youtube.com/watch?v=ahouX4FWOc8"
+                    class="video-direct-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch the Electromagnetic Piston Motor video on YouTube"
+                >
+                    <img
+                        src="https://img.youtube.com/vi/ahouX4FWOc8/maxresdefault.jpg"
+                        alt="Electromagnetic Piston Motor video thumbnail"
+                        loading="lazy"
+                        onerror="this.onerror=null; this.src='https://img.youtube.com/vi/ahouX4FWOc8/hqdefault.jpg';"
+                    >
+
+                    <span class="video-play-button">
+                        ▶ Watch Video
+                    </span>
+                </a>
+            </div>
+
+            <a
+                href="https://www.youtube.com/@EricFischerEngineeringPortfoli"
+                class="youtube-link"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Watch on YouTube
+                <span aria-hidden="true">↗</span>
+            </a>
+        </section>
+
+        <!-- =========================
+             EXPERIENCE
+        ========================== -->
+
+        <section id="experience" class="section">
+            <div class="section-heading">
+                <p class="section-label">Experience</p>
+
+                <h2>
+                    Professional engineering experience
+                </h2>
+
+                <p class="section-description">
+                    Field experience supporting major infrastructure work and
+                    learning how engineering decisions are implemented during
+                    construction.
+                </p>
+            </div>
+
+            <article class="experience-card">
+                <div class="experience-sidebar">
+                    <span class="experience-year">
+                        2025–2026
+                    </span>
+
+                    <div class="experience-company">
+                        <span>WSP</span>
+                    </div>
+                </div>
+
+                <div class="experience-content">
+                    <p class="experience-label">
+                        Construction Management
+                    </p>
+
+                    <h3>
+                        Construction Management Intern
+                    </h3>
+
+                    <p class="company">
+                        WSP · Walk Bridge Program · Norwalk, Connecticut · 2 Summers
+                    </p>
+
+                    <p class="experience-summary">
+                        Supported field inspections, construction
+                        documentation, quality assurance, construction
+                        management, payment processing, estimations, and
+                        mechanical analysis on a $2 billion movable-bridge
+                        infrastructure program.
+                    </p>
+
+                    <div class="experience-list">
+                        <span>Field inspections</span>
+                        <span>Daily work reports</span>
+                        <span>Concrete testing</span>
+                        <span>QA/QC</span>
+                        <span>Construction coordination</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- =========================
+             SKILLS
+        ========================== -->
+
+        <section id="skills" class="section skills-section">
+            <div class="section-heading">
+                <p class="section-label">Technical Toolkit</p>
+
+                <h2>Skills and software</h2>
+
+                <p class="section-description">
+                    Engineering, programming, analysis, research, and
+                    professional skills developed through academic projects,
+                    internships, and independent technical work.
+                </p>
+            </div>
+
+            <div class="skills-categories">
+                <article class="skill-category">
+                    <div class="skill-category-heading">
+                        <span class="skill-icon">01</span>
+
+                        <div>
+                            <h3>Mechanical Engineering</h3>
+
+                            <p>
+                                Design, analysis, fabrication, and testing
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-list">
+                        <span>Engineering Design</span>
+                        <span>Structural Analysis</span>
+                        <span>CAD Modeling</span>
+                        <span>Technical Drawing</span>
+                        <span>Prototyping</span>
+                        <span>Manufacturing</span>
+                        <span>Quality Assurance</span>
+                        <span>Quality Control</span>
+                        <span>Circuit Design</span>
+                        <span>Arduino</span>
+                        <span>Stepper Motor</span>
+                        <span>Soldering</span>
+                    </div>
+                </article>
+
+                <article class="skill-category">
+                    <div class="skill-category-heading">
+                        <span class="skill-icon">02</span>
+
+                        <div>
+                            <h3>Engineering Software</h3>
+
+                            <p>
+                                Modeling, computation, documentation, and
+                                development
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-list">
+                        <span>SolidWorks</span>
+                        <span>Onshape</span>
+                        <span>MATLAB</span>
+                        <span>Microsoft Excel</span>
+                        <span>Visual Studio Code</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </article>
+
+                <article class="skill-category">
+                    <div class="skill-category-heading">
+                        <span class="skill-icon">03</span>
+
+                        <div>
+                            <h3>Programming and Data</h3>
+
+                            <p>
+                                Development, data processing, and visualization
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-list">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>SQL</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>C++</span>
+                        <span>APIs</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Plotly</span>
+                        <span>yfinance</span>
+                        <span>Streamlit</span>
+                    </div>
+                </article>
+
+                <article class="skill-category">
+                    <div class="skill-category-heading">
+                        <span class="skill-icon">04</span>
+
+                        <div>
+                            <h3>
+                                Research and Professional Skills
+                            </h3>
+
+                            <p>
+                                Investigation, communication, and project
+                                execution
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="skill-list">
+                        <span>Research Skills</span>
+                        <span>Problem Solving</span>
+                        <span>Critical Thinking</span>
+                        <span>Data Analysis and Visualization</span>
+                        <span>Communication and Collaboration</span>
+                        <span>Project Management</span>
+                        <span>AI Prompting</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             COURSEWORK
+        ========================== -->
+
+        <section
+            id="coursework"
+            class="section coursework-section"
+        >
+            <div class="section-heading">
+                <p class="section-label">
+                    Academic Coursework
+                </p>
+
+                <h2>
+                    Mechanical Engineering Boston University
+                </h2>
+
+                <p class="section-description">
+                    College Coursework covering mathematics, physics, computing,
+                    design, mechanics, materials, energy systems, circuits,
+                    manufacturing, and reserch.
+                </p>
+            </div>
+
+            <div class="coursework-grid">
+                <article class="coursework-card">
+                    <div class="coursework-card-heading">
+                        <span
+                            class="coursework-status completed-status"
+                        >
+                            Completed
+                        </span>
+
+                        <h3>Taken Courses</h3>
+                    </div>
+
+                    <div class="course-list">
+                        <span>Chemistry for Engineers</span>
+                        <span>Introduction to Programming</span>
+                        <span>Programming for Engineers</span>
+                        <span>Multivariable Calculus</span>
+                        <span>Physics I</span>
+                        <span>Linear Algebra</span>
+                        <span>Physics II</span>
+                        <span>Electric Circuits</span>
+                        <span>Introduction to CAD</span>
+                        <span>Differential Equations</span>
+                        <span>Probability and Statistics</span>
+                        <span>Engineering Mechanics I</span>
+                        <span>Introduction to Engineering Design</span>
+                        <span>Energy and Thermodynamics</span>
+                        <span>Materials Science</span>
+                    </div>
+                </article>
+
+                <article
+                    class="coursework-card current-coursework-card"
+                >
+                    <div class="coursework-card-heading">
+                        <span
+                            class="coursework-status current-status"
+                        >
+                            Current
+                        </span>
+
+                        <h3>Current Courses</h3>
+                    </div>
+
+                    <div class="course-list">
+                        <span>Fluid Mechanics</span>
+                        <span>Engineering Mechanics II</span>
+                        <span>Mechanics of Materials</span>
+                        <span>Manufacturing Processes</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             CERTIFICATES
+        ========================== -->
+
+        <section
+            id="certificates"
+            class="section certificates-section"
+        >
+            <div class="section-heading">
+                <p class="section-label">
+                    Certificates
+                </p>
+
+                <h2>
+                    Certifications and continued learning
+                </h2>
+
+                <p class="section-description">
+                    Certificates earned through technical coursework,
+                    professional-development programs, and independent learning
+                    in data, programming, research, and engineering.
+                </p>
+            </div>
+
+            <!--
+                The certificate section reuses your personal-card classes,
+                so it will work with your existing CSS.
+            -->
+
+            <div class="personal-grid">
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/sqlpic2.png"
+                            alt="Querying Data certificate"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">02</span>
+
+                        <h3>Querying Data</h3>
+
+                        <p>
+                            Used SQL to filter, organize,
+                            aggregate, clean, and join to make insights on 
+                            real Intel Corp data. 
+                        </p>
+
+                        <a
+                            href="https://www.credential.net/06c1e9de-49e1-4ec0-9efa-fb79adc1f0ff#acc.BxacT610"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View certificate
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/pythoncert.png"
+                            alt="Python & Data certificate"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">03</span>
+
+                        <h3>Python & Data</h3>
+
+                        <p>
+                            Used Python, Pandas, Plotly Express and NumPy to clean, analyze, and visualize 
+                            data from the Grammy Awards official website.
+                        </p>
+
+                        <a
+                            href="....."
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View certificate
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/aicert.png"
+                            alt="AI Professional Skills certificate"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">04</span>
+
+                        <h3>AI Professional Skills</h3>
+
+                        <p>
+                            Used OpenAI's ChatGPT to assist with coding tasks and generate creative content 
+                            while optimizing prompts.
+                        </p>
+
+                        <a
+                            href="Assets/documents/additional-certificate.pdf"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View certificate
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/intercultural.png"
+                            alt="Intercultural Skills certificate"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">04</span>
+
+                        <h3>Intercultural Skills</h3>
+
+                        <p>
+                            Developed intercultural communication skills and learned 
+                            to navigate cultural differences in a professional context.
+                        </p>
+
+                        <a
+                            href="Assets/documents/additional-certificate.pdf"
+                            class="project-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            View certificate
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =========================
+             BEYOND ENGINEERING
+        ========================== -->
+
+        <section
+            id="personal"
+            class="section personal-section"
+        >
+            <div class="section-heading">
+                <p class="section-label">
+                    Beyond Engineering
+                </p>
+
+                <h2>
+                    A little more about me
+                </h2>
+
+                <p class="section-description">
+                    Outside of engineering, I enjoy activities that challenge
+                    me physically, strategically, creatively, and spiritually.
+                    Rugby has strengthened my leadership and teamwork, chess has
+                    sharpened my decision-making, guitar gives me a creative
+                    outlet, and serving as Chapter Chaplain allows me to build
+                    community through faith and fellowship.
+                </p>
+            </div>
+
+            <div class="personal-grid">
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/rugby.jpg"
+                            alt="Eric playing rugby"
+                            class="personal-image rugby-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">01</span>
+
+                        <h3>Rugby</h3>
+
+                        <p>
+                            I captain rugby at Boston University, where I have
+                            developed leadership, communication, resilience,
+                            and the ability to perform effectively as part of a
+                            team.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/church.jpg"
+                            alt="Eric serving as Kappa Sigma Chapter Chaplain"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">02</span>
+
+                        <h3>Kappa Sigma Chapter Chaplain</h3>
+
+                        <p>
+                            As Kappa Sigma Chapter Chaplain, I help create
+                            opportunities for Bible study, post-church brunch,
+                            fellowship, and stronger friendships rooted in faith
+                            and community.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/chess.png"
+                            alt="Eric playing chess"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">03</span>
+
+                        <h3>Chess</h3>
+
+                        <p>
+                            Chess helps me practice strategic thinking, pattern
+                            recognition, planning, and making decisions under
+                            pressure.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="personal-card">
+                    <div class="personal-image-wrapper">
+                        <img
+                            src="Assets/images/guitar.jpg"
+                            alt="Eric playing guitar"
+                            class="personal-image"
+                        >
+                    </div>
+
+                    <div class="personal-card-content">
+                        <span class="personal-number">04</span>
+
+                        <h3>Guitar</h3>
+
+                        <p>
+                            Playing guitar gives me a creative outlet and
+                            reinforces the value of patience, repetition, and
+                            steady improvement.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+
+        <section
+            id="contact"
+            class="section contact-wrapper"
+        >
+            <div class="contact-section">
+                <div class="contact-content">
+                    <p class="section-label">Contact</p>
+
+                    <h2>Let’s build something.</h2>
+
+                    <p>
+                        I am interested in mechanical engineering, aerospace,
+                        robotics, construction, product design, data, and software
+                        opportunities.
+                    </p>
+
+                    <a
+                        href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ericcarltondowneyf@gmail.com&amp;su=Engineering%20Portfolio%20Inquiry"
+                        class="button contact-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Send Me an Email
+                    </a>
+                </div>
+
+                <div class="contact-details">
+                    <a href="mailto:ericcarltondowneyf@gmail.com">
+                        <span>Personal email</span>
+
+                        <strong>
+                            ericcarltondowneyf@gmail.com
+                        </strong>
+                    </a>
+
+                    <a href="mailto:ecdf@bu.edu">
+                        <span>University email</span>
+                        <strong>ecdf@bu.edu</strong>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/eric-fischer-1b0b3b1b6/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>LinkedIn</span>
+                        <strong>Eric Fischer ↗</strong>
+                    </a>
+
+                    <a href="tel:+12034244564">
+                        <span>Phone</span>
+                        <strong>(203) 424-4564</strong>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>
+                © <span id="current-year"></span> Eric Fischer
+            </p>
+
+            <p>
+                Built with HTML, CSS, and JavaScript.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
