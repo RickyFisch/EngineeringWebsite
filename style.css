@@ -1700,3 +1700,46 @@ button:focus-visible {
         padding: 11px 17px;
     }
 }
+/* Gearbox case study */
+#gearbox {
+    grid-column: 1 / -1;
+    border-top: 4px solid var(--orange);
+}
+.lift-study {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 32px;
+}
+.lift-study p, #gearbox details p {
+    color: var(--muted);
+    font-size: .96rem;
+}
+.lift-study p + h4, #gearbox details { margin-top: 20px; }
+.lift-study h4 { margin-bottom: 8px; }
+.lift-results {
+    background: var(--navy);
+    color: white;
+    border-radius: 14px;
+    padding: 24px;
+}
+.lift-results h4 { color: var(--orange-light); }
+.lift-results dl { margin-bottom: 16px; }
+.lift-results dl div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px solid #ffffff38;
+    padding: 6px 0;
+}
+.lift-results dd { font-size: 1.4rem; font-weight: 800; }
+.lift-results p { color: var(--surface-blue); }
+#gearbox summary { cursor: pointer; color: var(--blue); font-weight: 700; }
+#gearbox details p { margin-top: 10px; max-width: 75ch; }
+.lift-media [hidden] { display: none; }
+.lift-media a { margin: 12px 20px 0 0; color: var(--blue); }
+@media (max-width: 800px) {
+    .lift-study { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+    .project-card h3 { overflow-wrap: anywhere; }
+}

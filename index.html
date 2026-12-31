@@ -136,12 +136,8 @@
                         </a>
 
                         <a
-                            href="Assets/documents/ericresumeVnew.pdf"
-                            class="button secondary-button"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View Résumé
+                            href="#gearbox" class="button secondary-button">
+                            Gearbox Case Study
                         </a>
                     </div>
 
@@ -280,10 +276,80 @@
             </div>
 
             <div class="project-grid">
-                <article class="project-card featured-project">
+                <article id="gearbox" class="project-card featured-project">
                     <div class="project-top">
                         <span class="project-number">01</span>
-                        <span class="project-type">Electromechanical</span>
+                        <span class="project-type">Team build · Tested</span>
+                    </div>
+                    <div class="lift-study">
+                        <div>
+                            <h3>4:1 Compound Gearbox</h3>
+                            <p>Our team built a gearbox to lift a load of about 7 kg
+                                at a target output speed of 25 rpm. The compound
+                                gear train trades speed for torque, turning the
+                                output shaft once for every four input revolutions.</p>
+                            <h4>From CAD to assembly</h4>
+                            <p>We modeled the housing in CAD, programmed toolpaths
+                                in Fusion CAM and CNC-machined the casing.
+                                During assembly, we corrected the fit between the
+                                shaft and housing.</p>
+                        </div>
+                        <div class="lift-results">
+                            <h4>Bench test</h4>
+                            <dl>
+                                <div><dt>Load</dt><dd>14 lb</dd></div>
+                                <div><dt>Vertical travel</dt><dd>30 in</dd></div>
+                                <div><dt>Elapsed time</dt><dd>≈18 s</dd></div>
+                            </dl>
+                            <p>That works out to an average lift speed of about
+                                1.7 in/s. At 6.35 kg, the test load was below
+                                the 7 kg design goal.</p>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>How spool size affects the lift</summary>
+                        <p>Each revolution takes up one circumference of line.
+                            As the line builds up on the spool, the effective radius
+                            grows. At a fixed shaft speed, a larger radius pulls
+                            in more line per second and requires more torque for
+                            the same load. The lift time alone cannot confirm the
+                            25 rpm target.</p>
+                    </details>
+                    <div class="lift-media">
+                        <a class="project-link" hidden>Watch the lift on YouTube ↗</a>
+                        <a class="project-link" hidden>View on Instagram ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">02</span>
+                        <span class="project-type">Fluids lab</span>
+                    </div>
+                    <h3>Water Jet Impact</h3>
+                    <p>The measured force of 0.353 N came in 0.015 N below
+                        the 0.368 N prediction. That puts the measurement
+                        about 4.1% below the predicted force.</p>
+                    <div class="tags"><span>Fluid mechanics</span><span>Force measurement</span></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">03</span>
+                        <span class="project-type">Simulation</span>
+                    </div>
+                    <h3>Flow Around a Sphere</h3>
+                    <p>A COMSOL study of external flow around a sphere.
+                        The curved surface provides a simple geometry for
+                        studying how fluid moves around an obstacle and
+                        into the wake downstream.</p>
+                    <div class="tags"><span>COMSOL</span><span>CFD</span></div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-top">
+                        <span class="project-number">04</span>
+                        <span class="project-type">CAD concept</span>
                     </div>
 
                     <h3>Electromagnetic Piston Motor</h3>
@@ -300,24 +366,20 @@
                         <span>Mechanical Design</span>
                     </div>
 
-                    <a href="#" class="project-link">
-                        View project
-                        <span aria-hidden="true">↗</span>
-                    </a>
                 </article>
 
                 <article class="project-card">
                     <div class="project-top">
-                        <span class="project-number">02</span>
+                        <span class="project-number">05</span>
                         <span class="project-type">Software</span>
                     </div>
 
                     <h3>Stock Analysis Platform</h3>
 
                     <p>
-                        A Python and Streamlit research platform for evaluating
-                        company fundamentals, technical indicators, investment
-                        hypotheses, and historical trading edges.
+                        An experimental Python and Streamlit dashboard for exploring
+                        company fundamentals and technical indicators. Trading
+                        strategies remain unvalidated.
                     </p>
 
                     <div class="tags">
@@ -327,15 +389,11 @@
                         <span>API Integration</span>
                     </div>
 
-                    <a href="#" class="project-link">
-                        View project
-                        <span aria-hidden="true">↗</span>
-                    </a>
                 </article>
 
                 <article class="project-card">
                     <div class="project-top">
-                        <span class="project-number">03</span>
+                        <span class="project-number">06</span>
                         <span class="project-type">Structural</span>
                     </div>
 
@@ -354,28 +412,28 @@
                     </div>
 
                     <a
-                        href="Assets/documents/Truss_Analysis_Under_Stress_MATLAB_Code_Class-Mechanics.m"
+                        href="https://github.com/RickyFisch/EngineeringWebsite/blob/main/Projects/Truss_Analysis_Under_Stress_MATLAB_Code_Class-Mechanics.m"
                         class="project-link"
                         target="_blank"
                         rel="noopener noreferrer"
                     >
-                        View project
+                        View MATLAB source
                         <span aria-hidden="true">↗</span>
                     </a>
                 </article>
 
                 <article class="project-card">
                     <div class="project-top">
-                        <span class="project-number">04</span>
+                        <span class="project-number">07</span>
                         <span class="project-type">Prototype</span>
                     </div>
 
                     <h3>Concrete Slump Testing Device</h3>
 
                     <p>
-                        An experimental device designed to estimate concrete
-                        consistency using rotational resistance, motor torque,
-                        and electrical current measurements.
+                        An experimental alternative to the slump test. The sensor
+                        reads motor current as an indirect indicator of rotational
+                        resistance. Testing with concrete is still pending.
                     </p>
 
                     <div class="tags">
@@ -385,10 +443,6 @@
                         <span>Construction</span>
                     </div>
 
-                    <a href="#" class="project-link">
-                        View project
-                        <span aria-hidden="true">↗</span>
-                    </a>
                 </article>
             </div>
         </section>
@@ -802,7 +856,7 @@
                         </p>
 
                         <a
-                            href="....."
+                            href="Assets/images/pythoncert.png"
                             class="project-link"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -833,7 +887,7 @@
                         </p>
 
                         <a
-                            href="Assets/documents/additional-certificate.pdf"
+                            href="Assets/images/aicert.png"
                             class="project-link"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -864,7 +918,7 @@
                         </p>
 
                         <a
-                            href="Assets/documents/additional-certificate.pdf"
+                            href="Assets/images/intercultural.png"
                             class="project-link"
                             target="_blank"
                             rel="noopener noreferrer"
